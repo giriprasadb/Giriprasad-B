@@ -27,5 +27,30 @@ Assignment 4: Ecommerce_Sales_Analysis_DAX_Visualization (Power BI)
 
 Tools Used: Microsoft Excel, Power BI Desktop, Power Query, DAX
 
+**Mini Project: Hotel Booking Data Analysis – Excel**
+
+- File: hotel_bookings_cleaned.xlsx
+
+Tools Used: Microsoft Excel, Power Query
+
+- Project Overview:
+Cleaned and prepared a hotel booking dataset for further analysis using Excel Power Query.
+
+Key Activities:
+
+- Explored and cleaned the hotel booking dataset.
+
+- Handled data errors and invalid values.
+
+= Replaced errors in the children column.
+
+= Removed duplicate records.
+
+= Standardized text using Trim and Proper Case transformations.
+
+= Validated the cleaned dataset.
+
+- Final Dataset: 87,396 records after cleaning.
+
 
 **Tools Used:** Microsoft Excel, Power BI desktop
