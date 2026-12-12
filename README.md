@@ -52,5 +52,31 @@ Key Activities:
 
 - Final Dataset: 87,396 records after cleaning.
 
+Project Overview
+
+- Cleaned and prepared a hotel booking dataset for further analysis using Excel Power Query.
+
+Key Activities
+
+- Explored and cleaned the hotel booking dataset.
+- Handled data errors and invalid values.
+- Replaced errors in the children column.
+- Removed duplicate records.
+- Replaced NULL values in company, agent and country columns with "Not Provided".
+- Standardized text using Trim and Proper Case transformations.
+- Converted reservation status date into the appropriate date format.
+- Reviewed and validated data types.
+- Prepared the final cleaned dataset for Power BI analysis.
+
+Power BI Analysis
+
+- Created seven interactive report pages.
+- Developed KPI cards for booking performance.
+- Analyzed booking trends and hotel types.
+- Evaluated customer types and market segments.
+- Analyzed cancellation patterns.
+- Used Key Influencers and Decomposition Tree.
+- Implemented drill-through functionality and page navigation.
+- Created an Executive Insights page with business recommendations.
 
 **Tools Used:** Microsoft Excel, Power BI desktop
