@@ -32,14 +32,6 @@ Practice MySQL DDL commands and constraints using an Employee Database.
 | 02_constraints.sql | Database creation with constraints |
 | 03_optional_tests.sql | Sample data and constraint tests |
 
-## How to Run
-
-1. Open MySQL Workbench.
-2. Connect to a disposable MySQL 8.0.16+ instance.
-3. Run the SQL files in order.
-
-**Warning:** Scripts 1 and 2 can delete the `employee` database. Back up any existing data first.
-
 ## Concepts Covered
 
 - CREATE DATABASE
